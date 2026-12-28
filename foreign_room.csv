@@ -1,0 +1,70 @@
+company,quarter_end,filing_date,fpi_pct,adr_pct,nri_pct,other_foreign_pct,foreign_total_pct,limit_pct,limit_utilized_pct,room_pct,room_source,source
+HDFCBANK,2018-06-30,2018-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_127868_23799_14072018024545_WEB.xml
+HDFCBANK,2018-09-30,2018-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_130967_49694_15102018101927_WEB.xml
+HDFCBANK,2018-12-31,2018-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_133487_70731_14012019124923_WEB.xml
+HDFCBANK,2019-03-31,2019-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_137173_96629_18042019022047_WEB.xml
+HDFCBANK,2019-06-30,2019-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_138425_113673_11072019104224_WEB.xml
+HDFCBANK,2019-09-30,2019-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_141587_147302_14102019045317_WEB.xml
+HDFCBANK,2019-12-31,2019-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_143672_187074_07012020025738_WEB.xml
+HDFCBANK,2020-03-31,2020-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_146215_237655_12042020104220_WEB.xml
+HDFCBANK,2020-06-30,2020-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_149011_280099_12072020024848_WEB.xml
+HDFCBANK,2020-09-30,2020-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_151256_332124_09102020085105_WEB.xml
+HDFCBANK,2020-12-31,2020-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_153774_380981_08012021045420_WEB.xml
+HDFCBANK,2021-03-31,2021-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_156498_428038_10042021060718_WEB.xml
+HDFCBANK,2021-06-30,2021-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_158924_478652_10072021055757_WEB.xml
+HDFCBANK,2021-09-30,2021-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_162639_539128_19102021074023_WEB.xml
+HDFCBANK,2021-12-31,2021-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_163978_581800_10012022085031_WEB.xml
+HDFCBANK,2022-03-31,2022-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_166286_627454_09042022093633_WEB.xml
+HDFCBANK,2022-06-30,2022-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_169315_688057_13072022080114_WEB.xml
+HDFCBANK,2022-09-30,2022-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_172097_735428_20102022105911_WEB.xml
+HDFCBANK,2022-12-31,2022-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_174566_769880_17012023051515_WEB.xml
+HDFCBANK,2023-03-31,2023-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_176474_817606_13042023041753_WEB.xml
+HDFCBANK,2023-06-30,2023-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_178228_874347_05072023052148_WEB.xml
+HDFCBANK,2023-09-30,2023-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_180521_939866_04102023021645_WEB.xml
+HDFCBANK,2023-12-31,2023-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_183667_1014433_10012024044348_WEB.xml
+HDFCBANK,2024-03-31,2024-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_185773_1080341_04042024011726_WEB.xml
+HDFCBANK,2024-06-30,2024-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_188593_1168862_02072024061533_WEB.xml
+HDFCBANK,2024-09-30,2024-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_191074_1258784_04102024085022_WEB.xml
+HDFCBANK,2024-12-31,2024-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_193840_1337043_03012025125244_WEB.xml
+HDFCBANK,2025-03-31,2025-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_196328_1408519_04042025045009_WEB.xml
+HDFCBANK,2025-06-30,2025-06-30,42.28816536935737,13.407857605912325,0.25273277575457975,0.0022152831636101083,55.95097103418789,7400.0,5595.0,1805.0,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1479249_09072025025118_WEB.xml
+HDFCBANK,2025-09-30,2025-09-30,41.90937429141126,13.383534431978676,0.2826110773222347,0.0022099951961866643,55.57772979590836,74.0,55.58,18.42,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1574385_13112025090903_WEB.xml
+HDFCBANK,2025-12-31,2025-12-31,41.29960678017244,13.365371417951874,0.277932083538382,0.00011029877364684547,54.94302058043634,74.0,54.949999999999996,19.050000000000004,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1595863_07012026112853_WEB.xml
+HDFCBANK,2026-03-31,2026-03-31,38.16134983475204,13.357738489631494,0.2816498447655413,0.00011153504310534939,51.800849704192174,51.800000000000004,74.0,-22.199999999999996,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1645257_02042026124041_WEB.xml
+HDFCBANK,2026-06-30,2026-06-30,36.25770985585896,13.31712728701711,0.29135750813239053,0.03322550606535729,49.89942015707382,74.0,49.9,24.1,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1687801_03072026023346_WEB.xml
+HDFCBANK,2026-09-30,2026-09-30,34.15684509514179,13.30221121745581,0.29516414478456615,0.00014676432290992595,47.75436722170508,74.0,47.75,26.25,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1733480_06102026050037_WEB.xml
+ICICIBANK,2018-03-31,2018-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_WEB_6419_20042018023814.xml
+ICICIBANK,2018-06-30,2018-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_128579_26099_18072018063216_WEB.xml
+ICICIBANK,2018-09-30,2018-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_131682_52335_17102018071046_WEB.xml
+ICICIBANK,2018-12-31,2018-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_134815_75963_21012019013551_WEB.xml
+ICICIBANK,2019-03-31,2019-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_137272_97512_19042019043322_WEB.xml
+ICICIBANK,2019-06-30,2019-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_139803_121857_19072019063753_WEB.xml
+ICICIBANK,2019-09-30,2019-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_142539_153140_18102019025046_WEB.xml
+ICICIBANK,2019-12-31,2019-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_145493_206961_20012020050112_WEB.xml
+ICICIBANK,2020-03-31,2020-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_146727_242230_21042020070722_WEB.xml
+ICICIBANK,2020-06-30,2020-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_149715_290072_17072020083800_WEB.xml
+ICICIBANK,2020-09-30,2020-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_152715_346360_20102020013642_WEB.xml
+ICICIBANK,2020-12-31,2020-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_154988_393872_19012021032139_WEB.xml
+ICICIBANK,2021-03-31,2021-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_157556_439501_19042021025855_WEB.xml
+ICICIBANK,2021-06-30,2021-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_159816_489166_19072021010611_WEB.xml
+ICICIBANK,2021-09-30,2021-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_162270_536114_18102021044654_WEB.xml
+ICICIBANK,2021-12-31,2021-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_164484_587129_13012022070618_WEB.xml
+ICICIBANK,2022-03-31,2022-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_167009_635633_14042022053119_WEB.xml
+ICICIBANK,2022-06-30,2022-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_169700_691792_16072022052217_WEB.xml
+ICICIBANK,2022-09-30,2022-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_172411_737475_20102022054702_WEB.xml
+ICICIBANK,2022-12-31,2022-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_174773_771716_18012023052050_WEB.xml
+ICICIBANK,2023-03-31,2023-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_177819_829108_20042023073351_WEB.xml
+ICICIBANK,2023-06-30,2023-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_179920_894771_20072023033505_WEB.xml
+ICICIBANK,2023-09-30,2023-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_182598_962151_20102023123008_WEB.xml
+ICICIBANK,2023-12-31,2023-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_184739_1026839_18012024034003_WEB.xml
+ICICIBANK,2024-03-31,2024-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_188055_1103014_20042024100914_WEB.xml
+ICICIBANK,2024-06-30,2024-06-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_190276_1194220_19072024031105_WEB.xml
+ICICIBANK,2024-09-30,2024-09-30,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_193135_1279881_19102024021926_WEB.xml
+ICICIBANK,2024-12-31,2024-12-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_195045_1348807_17012025012711_WEB.xml
+ICICIBANK,2025-03-31,2025-03-31,,,,,,,,,computed (74% cap),https://nsearchives.nseindia.in/corporate/xbrl/SHP_198697_1420995_21042025024359_WEB.xml
+ICICIBANK,2025-06-30,2025-06-30,37.995867452496,18.746834584131722,0.37925873656068965,0.0024599541450902977,57.1244207273335,7400.0,5699.0,1701.0,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1489434_21072025064422_WEB.xml
+ICICIBANK,2025-09-30,2025-09-30,37.02782104230873,18.725404083375096,0.38463722519719795,0.002460781608600444,56.14032313248962,74.0,56.00000000000001,17.999999999999993,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1550117_16102025031434_WEB.xml
+ICICIBANK,2025-12-31,2025-12-31,35.675909439809324,18.673643548520577,0.38885239377552944,0.0023806291649419694,54.74078601127037,74.0,54.58,19.42,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1601982_16012026121720_WEB.xml
+ICICIBANK,2026-03-31,2026-03-31,34.48669623842055,17.996511236135007,0.3907593174042457,0.00269268112954999,52.876659473089354,74.0,52.73,21.270000000000003,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1654552_20042026113117_WEB.xml
+ICICIBANK,2026-06-30,2026-06-30,49.8190159542507,16.03060096941819,0.4012926399644079,0.016725540408315465,66.26763510404162,74.0,50.09,23.909999999999997,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1694984_17072026015418_WEB.xml
+ICICIBANK,2026-09-30,2026-09-30,50.44091501685401,15.75503136787593,0.40101942893650117,0.0027587825867189915,66.59972459625315,74.0,50.68,23.32,reported,https://nsearchives.nseindia.in/corporate/xbrl/SHP_1743956_22102026042725_WEB.xml
