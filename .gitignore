@@ -6,3 +6,6 @@ results/notebook/
 # Paper files are not shared here
 *.pdf
 *.docx
+
+# Yahoo Finance prices may not be redistributed: code/get_prices.py downloads them
+data/adr_history_raw.csv

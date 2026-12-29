@@ -85,6 +85,9 @@ RES['event_placebo'] = dict(obs=float(obs), n_placebo=len(pl), share_as_low=floa
                             p05=float(np.quantile(pl, .05)), p01=float(np.quantile(pl, .01)), min=float(pl.min()))
 
 # ---------- 3. Wipro actual traded ADR price ----------
+_cwd = os.getcwd(); os.chdir(D)
+exec(open('code/get_prices.py', encoding='utf-8').read())   # downloads the price file if missing, then checks it
+ensure_prices(); os.chdir(_cwd)
 R = pd.read_csv(os.path.join(D, 'data/adr_history_raw.csv'), parse_dates=['date'])
 w = R[['date', 'WIT|Close', 'WIT|Stock Splits']].dropna(subset=['WIT|Close']).sort_values('date').reset_index(drop=True)
 sp = w['WIT|Stock Splits'].replace(0, 1).fillna(1).values

@@ -1,0 +1,145 @@
+{
+ "file": "data/adr_history_raw.csv (not distributed; see README)",
+ "source": "Yahoo Finance via yfinance 1.2.0",
+ "pulled": "2026-12-24",
+ "query": {
+  "tickers": [
+   "INFY",
+   "WIT",
+   "HDB",
+   "IBN",
+   "RDY",
+   "INFY.NS",
+   "WIPRO.NS",
+   "HDFCBANK.NS",
+   "ICICIBANK.NS",
+   "DRREDDY.NS",
+   "INR=X",
+   "^NSEI",
+   "^GSPC",
+   "^VIX",
+   "^INDIAVIX",
+   "DX-Y.NYB"
+  ],
+  "start": "2014-01-01",
+  "end_exclusive": "2026-12-24",
+  "auto_adjust": false,
+  "actions": true,
+  "fields": [
+   "Open",
+   "Close",
+   "Adj Close",
+   "Volume",
+   "Stock Splits",
+   "Dividends"
+  ]
+ },
+ "bytes": 3575649,
+ "sha256": "391edd13c615daa38b57af1f074ca0110a14609380358af3ac47ee3f85da2a51",
+ "rows": 3387,
+ "columns": 96,
+ "first_date": "2014-01-01",
+ "last_date": "2026-12-23",
+ "series": {
+  "INFY": {
+   "n": 3264,
+   "first": "2014-01-02",
+   "last": "2026-12-23",
+   "mean": 13.31285,
+   "min": 6.34375,
+   "max": 26.200001,
+   "sum": 43453.1438
+  },
+  "WIT": {
+   "n": 3264,
+   "first": "2014-01-02",
+   "last": "2026-12-23",
+   "mean": 2.754809,
+   "min": 1.285,
+   "max": 4.975,
+   "sum": 8991.695
+  },
+  "HDB": {
+   "n": 3264,
+   "first": "2014-01-02",
+   "last": "2026-12-23",
+   "mean": 25.750251,
+   "min": 7.6525,
+   "max": 41.875,
+   "sum": 84048.82
+  },
+  "IBN": {
+   "n": 3264,
+   "first": "2014-01-02",
+   "last": "2026-12-23",
+   "mean": 16.487831,
+   "min": 4.709091,
+   "max": 37.889999,
+   "sum": 53816.2801
+  },
+  "RDY": {
+   "n": 3264,
+   "first": "2014-01-02",
+   "last": "2026-12-23",
+   "mean": 10.925284,
+   "min": 5.698,
+   "max": 16.841999,
+   "sum": 35660.128
+  },
+  "INFY.NS": {
+   "n": 3201,
+   "first": "2014-01-01",
+   "last": "2026-12-23",
+   "mean": 1025.518212,
+   "min": 365.5625,
+   "max": 1999.699951,
+   "sum": 3282683.7957
+  },
+  "WIPRO.NS": {
+   "n": 3201,
+   "first": "2014-01-01",
+   "last": "2026-12-23",
+   "mean": 170.501318,
+   "min": 81.175003,
+   "max": 360.75,
+   "sum": 545774.7192
+  },
+  "HDFCBANK.NS": {
+   "n": 3201,
+   "first": "2014-01-01",
+   "last": "2026-12-23",
+   "mean": 588.616925,
+   "min": 156.625,
+   "max": 1012.900024,
+   "sum": 1884162.776
+  },
+  "ICICIBANK.NS": {
+   "n": 3201,
+   "first": "2014-01-01",
+   "last": "2026-12-23",
+   "mean": 653.718805,
+   "min": 166.363632,
+   "max": 1685.099976,
+   "sum": 2092553.8945
+  },
+  "DRREDDY.NS": {
+   "n": 3201,
+   "first": "2014-01-01",
+   "last": "2026-12-23",
+   "mean": 835.836442,
+   "min": 378.609985,
+   "max": 1446.800049,
+   "sum": 2675512.4496
+  },
+  "INR=X": {
+   "n": 3378,
+   "first": "2014-01-01",
+   "last": "2026-12-23",
+   "mean": 74.602081,
+   "min": 58.278,
+   "max": 96.8769,
+   "sum": 252005.828
+  }
+ },
+ "note": "Close statistics are on the raw Close column (split-adjusted by Yahoo, not dividend-adjusted)."
+}

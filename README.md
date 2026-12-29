@@ -8,7 +8,7 @@ The paper studies five Indian ADRs (Infosys INFY, Wipro WIT, HDFC Bank HDB, ICIC
 
 ```
 data/
-  adr_history_raw.csv        daily ADR, NSE and USD/INR closes (Yahoo Finance)
+  adr_history_fingerprint.json  hash and summary statistics of the Yahoo Finance price file (the file itself is not distributed)
   shareholding/              NSE shareholding-pattern filing lists, five firms; foreign_room.csv
   xbrl_cache/                the 177 NSE XBRL shareholding filings used
 code/
@@ -16,6 +16,7 @@ code/
   model.py                   the main model of Section 5: AltCloseW (w model, exact diffuse start), fit_w, sim_from, band_test
   parse_shp.py               parser for the XBRL shareholding filings
   download_shp.py            downloader that filled data/xbrl_cache/
+  get_prices.py              downloads the price file with the paper's exact query and checks it against the fingerprint
 scripts/                     one script per result, numbered in the order of the paper (00-10 main text, 11-19 Appendix B)
 results/
   main/                      outputs of scripts 00-10 and 17-20
@@ -63,14 +64,48 @@ The entries of `appendix/jobB.json` other than `MC2` are an earlier version of t
 
 ```bash
 pip install -r requirements.txt
+python code/get_prices.py          # downloads the Yahoo Finance prices and checks them (needs internet)
 python scripts/01_main_model.py
 ```
+
+The first step is optional: every script that needs prices downloads them itself if `data/adr_history_raw.csv` is missing.
 
 Every script finds the repository root itself. Run `01` before `00`, `07`, `09` and `10`; run `05` and `06` before `00` and `07`; run `18` before `19`. `02` is run once per pair (set `A` at the top); `18` takes `PAIR KIND NREP [SEED]` on the command line. Most model scripts take between half an hour and two hours on a laptop; `00`, `03`, `05`–`10`, `19` and `20` take seconds to minutes. Results were produced with Python 3.12 and the exact package versions pinned in `requirements.txt`. All random draws use fixed seeds, so reruns reproduce the saved results.
 
 ## Data sources
 
-Prices: Yahoo Finance. Shareholding filings: National Stock Exchange of India (XBRL corporate filings). The data are included for replication only; check the providers' terms before any other use.
+**Shareholding filings.** National Stock Exchange of India (XBRL corporate filings), public disclosures. The 177 filings used are in `data/xbrl_cache/`.
+
+**Prices.** Yahoo Finance. Its terms do not allow redistribution, so the price file is **not** in this repository. `code/get_prices.py` downloads it with the exact query used for the paper:
+
+- Tickers: `INFY`, `WIT`, `HDB`, `IBN`, `RDY`, `INFY.NS`, `WIPRO.NS`, `HDFCBANK.NS`, `ICICIBANK.NS`, `DRREDDY.NS`, `INR=X`, `^NSEI`, `^GSPC`, `^VIX`, `^INDIAVIX`, `DX-Y.NYB`
+- Dates: start 2014-01-01, end 2026-12-24 (exclusive, so the last day is 2026-12-23)
+- Options: `yf.download(..., auto_adjust=False, actions=True, group_by='column')`; fields Open, Close, Adj Close, Volume, Stock Splits, Dividends
+- Library: yfinance 1.2.0 (pinned in `requirements.txt`)
+- Original pull: 24 December 2026
+
+Yahoo revises its history from time to time (split and dividend adjustments, late corrections), so a new download may not match the original byte for byte. `get_prices.py` therefore checks the file against `data/adr_history_fingerprint.json` and reports any series that differ. A difference there comes from the data, not the code. The original file has:
+
+- SHA-256: `391edd13c615daa38b57af1f074ca0110a14609380358af3ac47ee3f85da2a51`
+- 3,575,649 bytes; 3,387 rows × 96 columns; 2014-01-01 to 2026-12-23
+
+Summary of the closing prices in the original file (raw `Close` column, which Yahoo adjusts for splits but not dividends):
+
+| Ticker | Series | Days | First | Last | Mean | Min | Max |
+|---|---|---:|---|---|---:|---:|---:|
+| `INFY` | Infosys ADR | 3,264 | 2014-01-02 | 2026-12-23 | 13.3128 | 6.3438 | 26.2000 |
+| `WIT` | Wipro ADR | 3,264 | 2014-01-02 | 2026-12-23 | 2.7548 | 1.2850 | 4.9750 |
+| `HDB` | HDFC Bank ADR | 3,264 | 2014-01-02 | 2026-12-23 | 25.7503 | 7.6525 | 41.8750 |
+| `IBN` | ICICI Bank ADR | 3,264 | 2014-01-02 | 2026-12-23 | 16.4878 | 4.7091 | 37.8900 |
+| `RDY` | Dr. Reddy's ADR | 3,264 | 2014-01-02 | 2026-12-23 | 10.9253 | 5.6980 | 16.8420 |
+| `INFY.NS` | Infosys NSE | 3,201 | 2014-01-01 | 2026-12-23 | 1025.5182 | 365.5625 | 1999.7000 |
+| `WIPRO.NS` | Wipro NSE | 3,201 | 2014-01-01 | 2026-12-23 | 170.5013 | 81.1750 | 360.7500 |
+| `HDFCBANK.NS` | HDFC Bank NSE | 3,201 | 2014-01-01 | 2026-12-23 | 588.6169 | 156.6250 | 1012.9000 |
+| `ICICIBANK.NS` | ICICI Bank NSE | 3,201 | 2014-01-01 | 2026-12-23 | 653.7188 | 166.3636 | 1685.1000 |
+| `DRREDDY.NS` | Dr. Reddy's NSE | 3,201 | 2014-01-01 | 2026-12-23 | 835.8364 | 378.6100 | 1446.8000 |
+| `INR=X` | USD/INR | 3,378 | 2014-01-01 | 2026-12-23 | 74.6021 | 58.2780 | 96.8769 |
+
+The author can share the original file with reviewers on request, for replication only.
 
 ## Licence
 

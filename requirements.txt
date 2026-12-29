@@ -5,6 +5,7 @@ scipy==1.18.1
 statsmodels==0.15.0
 matplotlib==3.11.2
 
-# Only needed to re-download data; all data used are already in data/
+# requests: only to re-download the NSE filings (already in data/)
+# yfinance: downloads the Yahoo Finance prices on the first run (not redistributed here)
 requests
-yfinance
+yfinance==1.2.0   # version used for the original price pull
