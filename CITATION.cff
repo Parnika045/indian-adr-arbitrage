@@ -5,6 +5,9 @@ authors:
   - family-names: Sabharwal
     given-names: Parnika
     affiliation: "Dr. B. R. Ambedkar School of Economics University, Bengaluru"
+
+
+
 type: software
 license: MIT
 repository-code: "https://github.com/Parnika045/indian-adr-arbitrage"
