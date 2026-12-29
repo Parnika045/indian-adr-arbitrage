@@ -9,15 +9,15 @@ import json, time, matplotlib
 matplotlib.use('Agg')
 import sys
 D = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); os.chdir(D)
-# usage: python 17_mc_job.py PAIR KIND NREP [SEED_TAG]   (KIND: power, size or band)
+# usage: python 17_review_simulations.py PAIR KIND NREP [SEED_TAG]   (KIND: power, size or band)
 PAIR, KIND, NREP = sys.argv[1], sys.argv[2], int(sys.argv[3]); TAG = sys.argv[4] if len(sys.argv) > 4 else ''
-nb = json.load(open('QRD2027_ADR_pipeline_v6.ipynb', encoding='utf-8'))
+nb = json.load(open('code/pipeline.ipynb', encoding='utf-8'))
 cells = [''.join(c['source']) for c in nb['cells'] if c['cell_type'] == 'code']
 G = {'__name__': '__main__'}
 for i in (0, 1, 2, 3): exec(cells[i], G)
 exec(cells[5].split('bench = {}')[0], G); exec(cells[9].split('fc = pd.DataFrame')[0], G)
-exec(open('review_common.py', encoding='utf-8').read(), G)
-OUT7 = os.path.join(D, 'results_v7'); G['OUT7'] = OUT7; G['A'] = PAIR; G['KIND'] = KIND; G['NREP'] = NREP; G['TAG'] = TAG
+exec(open('code/model.py', encoding='utf-8').read(), G)
+OUT7 = os.path.join(D, 'results/main'); G['OUT7'] = OUT7; G['A'] = PAIR; G['KIND'] = KIND; G['NREP'] = NREP; G['TAG'] = TAG
 exec(r'''
 import json
 d = pairs[A]; t0 = time.time()

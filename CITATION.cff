@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "A Slow Wedge and Fast Arbitrage: A Continuous-Time State Space Model of Indian ADR Premiums at Non-Synchronous Closes"
+authors:
+  - family-names: Sabharwal
+    given-names: Parnika
+    affiliation: "Dr. B. R. Ambedkar School of Economics University, Bengaluru"
+type: software
+license: MIT
+repository-code: "https://github.com/Parnika045/indian-adr-arbitrage"
+date-released: 2026-12-29

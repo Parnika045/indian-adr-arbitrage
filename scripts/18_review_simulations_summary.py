@@ -1,9 +1,9 @@
 """Summarise the review simulations (Table B.2 last ten rows; Table 5 last two rows).
 
-Inputs, written by scripts/17_mc_job.py:
-  results_v7/mc_power_{INFY,IBN}.json   main model simulated at the fitted estimates and re-estimated
-  results_v7/mc_size_{INFY,IBN}.json    fitted fixed-premium model (no slow premium), re-estimated
-  results_v7/mc_band_INFY.json, mc_band_WIT*.json
+Inputs, written by scripts/17_review_simulations.py:
+  results/main/mc_power_{INFY,IBN}.json   main model simulated at the fitted estimates and re-estimated
+  results/main/mc_size_{INFY,IBN}.json    fitted fixed-premium model (no slow premium), re-estimated
+  results/main/mc_band_INFY.json, mc_band_WIT*.json
                                         fitted linear model (no band); each sample re-estimated,
                                         smoothed/filtered and band-tested
 
@@ -18,7 +18,7 @@ import pandas as pd
 from scipy import stats
 
 D = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-OUT = os.path.join(D, 'results_v7')
+OUT = os.path.join(D, 'results/main')
 crit5 = stats.chi2.isf(0.10, 1)            # 50:50 chi2 mixture, 5% level
 critB = stats.chi2.isf(2 * 0.05 / 36, 1)   # same, Bonferroni over 36 tests
 S = {}

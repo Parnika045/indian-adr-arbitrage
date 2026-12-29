@@ -1,14 +1,14 @@
-# download_shp.py -- downloads NSE shareholding XBRL filings for INFY, WIPRO and DRREDDY into xbrl_cache/
+# download_shp.py -- downloads NSE shareholding XBRL filings for INFY, WIPRO and DRREDDY into data/xbrl_cache/
 # Run it from the QDR2027 folder:  python download_shp.py   (or paste into a Jupyter cell and run)
 # It only downloads; the parsing is done afterwards with parse_shp.py.
 import os, time, glob, urllib.request
 import pandas as pd
 
-os.makedirs('xbrl_cache', exist_ok=True)
+os.makedirs('data/xbrl_cache', exist_ok=True)
 HDR = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)', 'Accept': 'application/xml,text/xml,*/*'}
 
 def fetch(url):
-    fn = os.path.join('xbrl_cache', url.rstrip('/').split('/')[-1])
+    fn = os.path.join('data/xbrl_cache', url.rstrip('/').split('/')[-1])
     if os.path.exists(fn) and os.path.getsize(fn) > 1000:
         return 'cached'
     for attempt in range(3):
@@ -25,7 +25,7 @@ def fetch(url):
 
 counts = {}
 for sym in ['INFY', 'WIPRO', 'DRREDDY']:
-    files = glob.glob(f'CF-Shareholding-Pattern-equities-{sym}-*.csv')
+    files = glob.glob(f'data/shareholding/CF-Shareholding-Pattern-equities-{sym}-*.csv')
     if not files:
         print('index file missing for', sym); continue
     idx = pd.read_csv(files[0], encoding='utf-8-sig')

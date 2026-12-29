@@ -1,5 +1,5 @@
-# review_common.py -- generalised continuous-time ADR model used in the revision (results_v7).
-# Run after cells 0-3 of QRD2027_ADR_pipeline_v6.ipynb (data, alternating_obs, fit_ct, fit_best, STARTS, MU_START)
+# code/model.py -- generalised continuous-time ADR model used in the revision (results/main).
+# Run after cells 0-3 of code/pipeline.ipynb (data, alternating_obs, fit_ct, fit_best, STARTS, MU_START)
 # and the function definitions of cells 5 and 9 (same_date_vecm, band_search, nw_var, dm_test).
 import json, numpy as np, pandas as pd, time
 import statsmodels.api as sm

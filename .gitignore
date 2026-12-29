@@ -1,7 +1,7 @@
 __pycache__/
 .ipynb_checkpoints/
-results_audit/
 .cache/
+results/notebook/
 
 # Paper files are not shared here
 *.pdf

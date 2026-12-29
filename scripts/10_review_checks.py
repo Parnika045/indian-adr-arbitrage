@@ -1,4 +1,4 @@
-"""Robustness checks added after review (results in results_v7/review_checks.json).
+"""Robustness checks added after review (results in results/main/review_checks.json).
 
 1. H6 conversion-flow regression: moving-block bootstrap of whole quarters (block length 4,
    4,999 replications) and a version with firm-specific linear trends (Table 7, last two rows).
@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 
 D = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-OUT = os.path.join(D, 'results_v7')
+OUT = os.path.join(D, 'results/main')
 RES = {}
 
 # ---------- 1. H6: baseline FE, block bootstrap, firm trends ----------
@@ -85,7 +85,7 @@ RES['event_placebo'] = dict(obs=float(obs), n_placebo=len(pl), share_as_low=floa
                             p05=float(np.quantile(pl, .05)), p01=float(np.quantile(pl, .01)), min=float(pl.min()))
 
 # ---------- 3. Wipro actual traded ADR price ----------
-R = pd.read_csv(os.path.join(D, 'adr_history_raw.csv'), parse_dates=['date'])
+R = pd.read_csv(os.path.join(D, 'data/adr_history_raw.csv'), parse_dates=['date'])
 w = R[['date', 'WIT|Close', 'WIT|Stock Splits']].dropna(subset=['WIT|Close']).sort_values('date').reset_index(drop=True)
 sp = w['WIT|Stock Splits'].replace(0, 1).fillna(1).values
 fut = np.append(np.cumprod(sp[::-1])[::-1][1:], 1.0)   # product of splits strictly after each date
