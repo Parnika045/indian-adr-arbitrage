@@ -33,6 +33,7 @@ The paper studies five Indian ADRs (Infosys INFY, Wipro WIT, HDFC Bank HDB, ICIC
 | `01_timing_and_arima_checks.py` | Table B.1 and the ARIMA benchmark |
 | `02`–`05_job*.py` | Table B.2 (simulations, Student-t bootstrap) and Table B.3 (extensions) |
 | `16_review_checks.py` | Table 7 bootstrap and firm-trend rows, the 2017 placebo test (Section 7.1), Wipro actual prices (footnote 7), ARIMA gains |
+| `17_mc_job.py`, `18_mc_summary.py` | Review simulations: Table B.2 last ten rows and Table 5 last two rows (band test with the first stage re-estimated) |
 
 The scripts are the code as it was run. Each one executes the setup cells of the pipeline notebook, loads `review_common.py`, and writes its output to `results_v7/` (script 01 writes to `results_audit/`).
 
