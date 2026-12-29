@@ -66,7 +66,7 @@ pip install -r requirements.txt
 python scripts/01_main_model.py
 ```
 
-Every script finds the repository root itself. Run `01` before `00`, `07`, `09` and `10`; run `05` and `06` before `00` and `07`; run `18` before `19`. `02` is run once per pair (set `A` at the top); `18` takes `PAIR KIND NREP [SEED]` on the command line. Most model scripts take between half an hour and two hours on a laptop; `00`, `03`, `05`–`10`, `19` and `20` take seconds to minutes. Results were produced with Python 3.12, numpy 2.5, pandas 3.1, scipy 1.18, statsmodels 0.15 and matplotlib 3.11.
+Every script finds the repository root itself. Run `01` before `00`, `07`, `09` and `10`; run `05` and `06` before `00` and `07`; run `18` before `19`. `02` is run once per pair (set `A` at the top); `18` takes `PAIR KIND NREP [SEED]` on the command line. Most model scripts take between half an hour and two hours on a laptop; `00`, `03`, `05`–`10`, `19` and `20` take seconds to minutes. Results were produced with Python 3.12 and the exact package versions pinned in `requirements.txt`. All random draws use fixed seeds, so reruns reproduce the saved results.
 
 ## Data sources
 
