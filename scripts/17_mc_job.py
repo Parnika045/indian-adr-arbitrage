@@ -1,22 +1,30 @@
+"""Review simulations: one job per call (pair, kind, replications).
+The paper uses: INFY/IBN power 200, INFY/IBN size 200, INFY band 199, WIT band 199 plus
+three extra WIT band runs with seed tags 1-3 and 40 replications each. Each run stops at a time cap
+(240 min; 130 min for tagged runs), so the saved sample counts are 184, 118, 121, 122, 180 and 86+37+39+39.
+"""
 import os
 os.environ.setdefault('OMP_NUM_THREADS','1'); os.environ.setdefault('OPENBLAS_NUM_THREADS','1'); os.environ.setdefault('MKL_NUM_THREADS','1')
 import json, time, matplotlib
 matplotlib.use('Agg')
-D = r'C:\Users\hp\OneDrive\Attachments\Desktop\QDR2027'; os.chdir(D)
+import sys
+D = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); os.chdir(D)
+# usage: python 17_mc_job.py PAIR KIND NREP [SEED_TAG]   (KIND: power, size or band)
+PAIR, KIND, NREP = sys.argv[1], sys.argv[2], int(sys.argv[3]); TAG = sys.argv[4] if len(sys.argv) > 4 else ''
 nb = json.load(open('QRD2027_ADR_pipeline_v6.ipynb', encoding='utf-8'))
 cells = [''.join(c['source']) for c in nb['cells'] if c['cell_type'] == 'code']
 G = {'__name__': '__main__'}
 for i in (0, 1, 2, 3): exec(cells[i], G)
 exec(cells[5].split('bench = {}')[0], G); exec(cells[9].split('fc = pd.DataFrame')[0], G)
 exec(open('review_common.py', encoding='utf-8').read(), G)
-OUT7 = os.path.join(D, 'results_v7'); G['OUT7'] = OUT7; G['A'] = '__PAIR__'; G['KIND'] = '__KIND__'; G['NREP'] = __NREP__
+OUT7 = os.path.join(D, 'results_v7'); G['OUT7'] = OUT7; G['A'] = PAIR; G['KIND'] = KIND; G['NREP'] = NREP; G['TAG'] = TAG
 exec(r'''
 import json
 d = pairs[A]; t0 = time.time()
 o, (m1, r1), (m0, r0), _ = fit_w(d)
 print(A, KIND, 'fitted', round(r1.llf, 2), round(r0.llf, 2), f'{time.time()-t0:.0f}s', flush=True)
-fn = f'{OUT7}/mc_{KIND}_{A}.json'
-rng = np.random.default_rng(20261228 + (0 if KIND == 'power' else 1 if KIND == 'size' else 2))
+fn = f'{OUT7}/mc_{KIND}_{A}{("_s" + TAG) if TAG else ""}.json'
+rng = np.random.default_rng(20270100 + int(TAG)) if TAG else np.random.default_rng(20261228 + (0 if KIND == 'power' else 1 if KIND == 'size' else 2))
 out = []; t1 = time.time()
 def refit(y):
     mb1 = AltCloseW(y, m1.isA, m1.h, tv=True); mb0 = AltCloseW(y, m1.isA, m1.h, tv=False)
