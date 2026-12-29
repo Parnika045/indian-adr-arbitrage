@@ -32,6 +32,9 @@ fe_reg(d2, 'd_dr', ['mu_end'], 'flow_FE')
 fe_reg(d2, 'd_dr', ['mu_pos', 'mu_neg'], 'flow_asym_FE')
 # per-firm time series of the flow regression (Newey-West)
 for a, g in d2.groupby('adr'):
+    if g.mu_end.std() < 1e-8:  # constant slow premium (RDY): slope not identified
+        RES[f'flow_{a}'] = dict(coef=None, t=None, n=int(len(g)), mean_mu=float(g.mu_end.mean()), mean_ddr=float(g.d_dr.mean()), note='slow premium constant; slope not identified')
+        print(a, 'flow coef not identified (constant slow premium)'); continue
     r = sm.OLS(g.d_dr, sm.add_constant(g[['mu_end']])).fit(cov_type='HAC', cov_kwds={'maxlags': 4})
     RES[f'flow_{a}'] = dict(coef=float(r.params['mu_end']), t=float(r.tvalues['mu_end']), n=int(r.nobs), mean_mu=float(g.mu_end.mean()), mean_ddr=float(g.d_dr.mean()))
     print(a, 'flow coef', round(r.params['mu_end'], 3), 't', round(r.tvalues['mu_end'], 2), 'n', int(r.nobs), '| mean mu', round(g.mu_end.mean(), 2), 'mean d_dr', round(g.d_dr.mean(), 3))
