@@ -18,7 +18,8 @@ The paper studies five Indian ADRs (Infosys INFY, Wipro WIT, HDFC Bank HDB, ICIC
 | `CF-Shareholding-Pattern-*.csv`, `foreign_room.csv` | NSE shareholding-pattern filing lists. |
 | `download_shp.py`, `parse_shp.py`, `shareholding_and_dividends.ipynb` | Download and parse the NSE XBRL shareholding filings. |
 | `xbrl_cache/` | The 177 XBRL filings used, cached so the panel can be rebuilt without NSE access. |
-| `results_v7/` | All results: JSON outputs of each job, smoothed states, shareholding panels and the two figures. |
+| `results_review/` | Outputs of scripts 01b–05 (Tables B.1–B.3). |
+| `results_v7/` | Main results: JSON outputs of each job, smoothed states, shareholding panels and the two figures. |
 
 ## Which script gives which result
 
@@ -30,12 +31,13 @@ The paper studies five Indian ADRs (Infosys INFY, Wipro WIT, HDFC Bank HDB, ICIC
 | `13`–`15_conversion_flow_*.py` | Table 7 (H6) |
 | `10`–`12_*` | Shareholding panels used by Table 7 |
 | `08_jobF2_split_sample.py` | Table B.5 |
-| `01_timing_and_arima_checks.py` | Table B.1 and the ARIMA benchmark |
-| `02`–`05_job*.py` | Table B.2 (simulations, Student-t bootstrap) and Table B.3 (extensions) |
-| `16_review_checks.py` | Table 7 bootstrap and firm-trend rows, the 2017 placebo test (Section 7.1), Wipro actual prices (footnote 7), ARIMA gains |
+| `01_timing_and_arima_checks.py` | Early clock-time checks (fixed vs 10/24 gap, ARIMA, band tests); its output file was not kept and no table now relies on it |
+| `01b_fixed_gap_fits.py` | Table B.1, fixed-gap rows (`results_review/timing_fixed_gap.json`); the exact-gap rows come from `results_review/jobA.json` |
+| `02`–`05_job*.py` | Table B.2 (simulations, Student-t bootstrap) and Table B.3 (extensions); outputs in `results_review/` |
+| `16_review_checks.py` | Table 7 bootstrap and firm-trend rows, the 2017 placebo test (Section 7.1), Wipro actual prices (footnote 6), ARIMA gains |
 | `17_mc_job.py`, `18_mc_summary.py` | Review simulations: Table B.2 last ten rows and Table 5 last two rows (band test with the first stage re-estimated) |
 
-The scripts are the code as it was run. Each one executes the setup cells of the pipeline notebook, loads `review_common.py`, and writes its output to `results_v7/` (script 01 writes to `results_audit/`).
+The scripts are the code as it was run. Each one executes the setup cells of the pipeline notebook, loads `review_common.py`, and writes its output to `results_v7/` (scripts 01b–05 write to `results_review/`).
 
 ## Running
 
