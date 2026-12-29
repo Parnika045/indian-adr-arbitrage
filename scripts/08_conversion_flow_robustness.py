@@ -21,5 +21,7 @@ R['contemporaneous'] = run(base.assign(mu_lag=base.groupby('adr').mu_end.shift(1
 for a in ['HDB', 'IBN', 'INFY', 'RDY', 'WIT']:
     R[f'drop_{a}'] = run(base[base.adr != a], 'd_dr', 'mu_end', f'drop {a}')
 # how many firm-quarters identify each slope
-print('quarters with mu<0 by firm:', base[base.mu_end < 0].groupby('adr').size().to_dict(), '| mu>0:', base[base.mu_end > 0].groupby('adr').size().to_dict())
+R['quarters_mu_negative'] = {k: int(v) for k, v in base[base.mu_end < 0].groupby('adr').size().items()}
+R['quarters_mu_positive'] = {k: int(v) for k, v in base[base.mu_end > 0].groupby('adr').size().items()}
+print('quarters with mu<0 by firm:', R['quarters_mu_negative'], '| mu>0:', R['quarters_mu_positive'])
 json.dump(R, open('results/main/receipt_supply_robust.json', 'w'), indent=1)

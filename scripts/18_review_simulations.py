@@ -9,7 +9,7 @@ import json, time, matplotlib
 matplotlib.use('Agg')
 import sys
 D = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); os.chdir(D)
-# usage: python 17_review_simulations.py PAIR KIND NREP [SEED_TAG]   (KIND: power, size or band)
+# usage: python 18_review_simulations.py PAIR KIND NREP [SEED_TAG]   (KIND: power, size or band)
 PAIR, KIND, NREP = sys.argv[1], sys.argv[2], int(sys.argv[3]); TAG = sys.argv[4] if len(sys.argv) > 4 else ''
 nb = json.load(open('code/pipeline.ipynb', encoding='utf-8'))
 cells = [''.join(c['source']) for c in nb['cells'] if c['cell_type'] == 'code']

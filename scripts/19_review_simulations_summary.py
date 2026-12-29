@@ -1,6 +1,6 @@
 """Summarise the review simulations (Table B.2 last ten rows; Table 5 last two rows).
 
-Inputs, written by scripts/17_review_simulations.py:
+Inputs, written by scripts/18_review_simulations.py:
   results/main/mc_power_{INFY,IBN}.json   main model simulated at the fitted estimates and re-estimated
   results/main/mc_size_{INFY,IBN}.json    fitted fixed-premium model (no slow premium), re-estimated
   results/main/mc_band_INFY.json, mc_band_WIT*.json
