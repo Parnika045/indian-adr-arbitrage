@@ -4,8 +4,6 @@ Code, data and results for **"A Slow Wedge and Fast Arbitrage: A Continuous-Time
 
 The paper studies five Indian ADRs (Infosys INFY, Wipro WIT, HDFC Bank HDB, ICICI Bank IBN, Dr. Reddy's RDY) against their NSE shares, 2014–2026. It models the log premium as a slow random-walk wedge plus fast pricing errors on each venue. It observes the premium at the NSE and NYSE closes, which are 10 to 11 hours apart. It estimates the model by exact-diffuse Kalman filtering and maximum likelihood.
 
-`paper.pdf` is the submitted version.
-
 ## Repository layout
 
 | Path | Contents |

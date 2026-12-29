@@ -2,3 +2,7 @@ __pycache__/
 .ipynb_checkpoints/
 results_audit/
 .cache/
+
+# Paper files are not shared here
+*.pdf
+*.docx
